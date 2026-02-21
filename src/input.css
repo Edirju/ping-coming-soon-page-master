@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Libre Franklin';
+  src: url('../assets/fonts/Libre_Franklin/LibreFranklin-VariableFont_wght.ttf');
+  font-weight: 300 600 700;
+  font-style: normal;
+  font-display: swap;
+  font-optical-sizing: auto;
+}
+
+@theme {
+  --color-Blue-200: hsl(223, 100%, 88%);
+  --color-Blue-500: hsl(223, 87%, 63%);
+  --color-Blue-950: hsl(209, 33%, 12%);
+  --color-Gray-400: hsl(0, 0%, 59%);
+  --color-Red-400: hsl(354, 100%, 66%);
+  --color-White: hsl(0, 100%, 100%);
+  
+  --font-libre-franklin: 'Libre Franklin';
+}
+
